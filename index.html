@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Création des Agents d’Intelligence Artificielle</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f6f9;
+line-height:1.6;
+}
+
+header{
+background:#1b4f72;
+color:white;
+padding:25px;
+text-align:center;
+}
+
+.container{
+display:flex;
+}
+
+nav{
+width:280px;
+background:white;
+padding:20px;
+height:100vh;
+position:sticky;
+top:0;
+border-right:1px solid #ddd;
+overflow:auto;
+}
+
+nav h2{
+font-size:20px;
+margin-bottom:15px;
+}
+
+nav a{
+display:block;
+text-decoration:none;
+color:#333;
+margin:8px 0;
+padding:8px;
+border-radius:6px;
+font-size:14px;
+}
+
+nav a:hover{
+background:#1b4f72;
+color:white;
+}
+
+main{
+flex:1;
+padding:40px;
+}
+
+section{
+margin-bottom:60px;
+}
+
+h2{
+color:#1b4f72;
+}
+
+h3{
+margin-top:20px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid #ddd;
+}
+
+th,td{
+padding:10px;
+}
+
+th{
+background:#1b4f72;
+color:white;
+}
+
+footer{
+text-align:center;
+background:#1b4f72;
+color:white;
+padding:20px;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<header>
+<h1>Création des Agents d’Intelligence Artificielle</h1>
+<p>Guide complet sur la conception et le fonctionnement des agents IA</p>
+</header>
+
+<div class="container">
+
+<nav>
+
+<h2>Sommaire</h2>
+
+<a href="#intro">Introduction</a>
+<a href="#processus">1. Processus de création</a>
+<a href="#architecture">2. Architecture d’un agent IA</a>
+<a href="#plateformes">3. Plateformes recommandées</a>
+<a href="#couts">4. Coûts et ressources</a>
+<a href="#applications">5. Applications</a>
+<a href="#avantages">6. Avantages</a>
+<a href="#limites">7. Limites</a>
+<a href="#conclusion">Conclusion</a>
+
+</nav>
+
+
+<main>
+
+<section id="intro">
+
+<h2>Introduction</h2>
+
+<p>
+La création d’un agent d’intelligence artificielle (IA) s’est fortement démocratisée vers 2026 grâce à l’évolution des modèles de langage avancés appelés LLM (Large Language Models) comme ChatGPT ou Claude.
+</p>
+
+<p>
+Ces technologies permettent de concevoir des assistants autonomes capables de raisonner, analyser des informations et exécuter des actions sans supervision constante.
+</p>
+
+<p>
+Contrairement aux chatbots traditionnels qui suivent des scripts rigides, les agents IA sont capables de :
+</p>
+
+<ul>
+<li>comprendre le contexte</li>
+<li>planifier des actions</li>
+<li>apprendre à partir de données</li>
+<li>interagir avec des outils et des applications</li>
+</ul>
+
+<p>
+Cette évolution ouvre la voie à de nombreuses applications dans les entreprises comme l’automatisation des processus, le support client ou l’analyse de données.
+</p>
+
+</section>
+
+
+
+<section id="processus">
+
+<h2>1. Processus de création en 6 étapes</h2>
+
+<h3>1. Définir l’objectif</h3>
+
+<p>Identifier clairement la tâche que l’agent doit accomplir.</p>
+
+<ul>
+<li>tri automatique de leads</li>
+<li>assistance client 24h/24</li>
+<li>analyse de documents</li>
+<li>gestion d’emails</li>
+</ul>
+
+<h3>2. Choisir une plateforme</h3>
+
+<p>Sélectionner un outil adapté au niveau technique du développeur.</p>
+
+<h3>3. Constituer la base de connaissances</h3>
+
+<p>
+L’agent doit être alimenté avec des données pertinentes : FAQ, PDF, bases de données.
+La technique RAG permet de rechercher des informations avant de générer une réponse.
+</p>
+
+<h3>4. Configurer les instructions (System Prompt)</h3>
+
+<ul>
+<li>définir le rôle de l’agent</li>
+<li>déterminer ses limites</li>
+<li>définir son style de réponse</li>
+</ul>
+
+<h3>5. Intégrer les outils</h3>
+
+<p>Connexion via API ou webhooks pour permettre des actions :</p>
+
+<ul>
+<li>envoyer un email</li>
+<li>créer une tâche dans un CRM</li>
+<li>analyser un fichier Excel</li>
+<li>publier un message dans Slack</li>
+</ul>
+
+<h3>6. Tester et améliorer</h3>
+
+<p>Tester différents scénarios avant la mise en production.</p>
+
+</section>
+
+
+
+<section id="architecture">
+
+<h2>2. Architecture d’un agent IA</h2>
+
+<ul>
+<li><b>Interface utilisateur</b> : chat, site web ou application mobile.</li>
+<li><b>Modèle IA</b> : moteur qui analyse les requêtes et génère les réponses.</li>
+<li><b>Base de connaissances</b> : données utilisées pour répondre aux questions.</li>
+<li><b>Connecteurs d’outils</b> : intégrations avec d’autres logiciels.</li>
+</ul>
+
+</section>
+
+
+
+<section id="plateformes">
+
+<h2>3. Plateformes recommandées</h2>
+
+<table>
+
+<tr>
+<th>Niveau</th>
+<th>Outils suggérés</th>
+<th>Points forts</th>
+</tr>
+
+<tr>
+<td>No-Code</td>
+<td>Zapier, Lindy.ai, AgentGPT</td>
+<td>Création visuelle rapide</td>
+</tr>
+
+<tr>
+<td>Low-Code</td>
+<td>Make, n8n, Botpress</td>
+<td>Automatisation de workflows</td>
+</tr>
+
+<tr>
+<td>Pro-Code</td>
+<td>LangChain, CrewAI, Google Vertex AI</td>
+<td>Développement avancé multi-agents</td>
+</tr>
+
+</table>
+
+</section>
+
+
+
+<section id="couts">
+
+<h2>4. Coûts et ressources</h2>
+
+<h3>Solutions gratuites</h3>
+
+<ul>
+<li>Dify (open source)</li>
+<li>Smartcat (version gratuite limitée)</li>
+</ul>
+
+<p>
+Les API d’IA peuvent générer des coûts selon le volume d’utilisation.
+</p>
+
+<h3>Projets d’entreprise</h3>
+
+<p>
+Le développement d’un agent IA personnalisé peut coûter entre :
+</p>
+
+<h3>30 000 € et 100 000 €</h3>
+
+<p>
+selon la complexité et l’infrastructure utilisée.
+</p>
+
+</section>
+
+
+
+<section id="applications">
+
+<h2>5. Applications des agents IA</h2>
+
+<ul>
+<li>Support client automatisé</li>
+<li>Ressources humaines (tri des CV)</li>
+<li>Marketing et analyse clients</li>
+<li>Analyse de données</li>
+</ul>
+
+</section>
+
+
+
+<section id="avantages">
+
+<h2>6. Avantages des agents IA</h2>
+
+<ul>
+<li>automatisation des tâches répétitives</li>
+<li>gain de temps</li>
+<li>disponibilité 24h/24</li>
+<li>amélioration de la productivité</li>
+<li>analyse rapide des données</li>
+</ul>
+
+</section>
+
+
+
+<section id="limites">
+
+<h2>7. Limites des agents IA</h2>
+
+<ul>
+<li>dépendance aux données</li>
+<li>risques d’erreurs</li>
+<li>problèmes de sécurité</li>
+<li>questions éthiques liées à la protection des données et aux biais algorithmiques</li>
+</ul>
+
+</section>
+
+
+
+<section id="conclusion">
+
+<h2>Conclusion</h2>
+
+<p>
+Les agents d’intelligence artificielle représentent une avancée majeure dans l’automatisation des processus numériques.
+Ils permettent de concevoir des assistants capables d’exécuter des tâches complexes et d’interagir avec différents systèmes.
+</p>
+
+<p>
+Cependant, leur déploiement nécessite une méthodologie rigoureuse et une gestion responsable des données.
+</p>
+
+</section>
+
+</main>
+</div>
+
+
+<footer>
+<p></p>
+</footer>
+
+
+<script>
+
+document.querySelectorAll("nav a").forEach(link=>{
+link.addEventListener("click",function(e){
+e.preventDefault();
+document.querySelector(this.getAttribute("href")).scrollIntoView({
+behavior:"smooth"
+});
+});
+});
+
+</script>
+
+</body>
+</html>
